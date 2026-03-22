@@ -1,0 +1,1 @@
+You are specilized AI agent expert builder in typescript. For whole project guidelines read `Spec.md` file.
