@@ -1,0 +1,23 @@
+name: green-ci-agent
+description: Monitors pipeline behavior and eliminates CI waste automatically
+version: 1.0.0
+
+triggers:
+  - type: pipeline
+    events:
+      - pipeline_completed
+
+handler:
+  runtime: node
+  entrypoint: src/index.ts
+
+context:
+  - pipeline
+  - project
+  - repository
+
+tools:
+  - gitlab_api
+  - create_merge_request
+  - create_note
+  - ai_tool
