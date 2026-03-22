@@ -20,7 +20,7 @@ const {
 } = process.env;
 
 
-export async function handler(event: PipelineEvent): Promise<void> {
+export async function run(event: PipelineEvent): Promise<void> {
   const { projectId, pipelineId, branch, sha } = event;
 
   // 1. Fetch all data

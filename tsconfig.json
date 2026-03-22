@@ -9,8 +9,25 @@
     "esModuleInterop": true,
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,
-    "resolveJsonModule": true
+    "resolveJsonModule": true,
+    "baseUrl": ".",
+    "paths": {
+      "gitlab_duo_agent_platform": ["src/mocks/gitlab_duo_agent_platform"]
+    }
   },
-  "include": ["src/**/*"],
-  "exclude": ["node_modules", "dist"]
+  "files": [
+    "src/index.ts",
+    "src/types.ts",
+    "src/claude.ts",
+    "src/fetcher.ts",
+    "src/engines/behavior.ts",
+    "src/engines/waste.ts",
+    "src/aggregator.ts",
+    "src/patcher.ts",
+    "src/output/comment.ts",
+    "src/output/mr.ts",
+    "src/declarations.d.ts",
+    "src/test-run.ts",
+    "src/test-local.ts"
+  ]
 }
